@@ -1,5 +1,6 @@
 """Post to the FOOTBALL channel (TikTok @dexedits62 + YouTube @dexedits-y3y) through its own Zernio account.
-The API key is read from ~/.config/dex-football/zernio.key (never commit it). The F1 channel keeps using the Zernio
+The API key comes from env ZERNIO_FOOTBALL_KEY, a file in ZERNIO_FOOTBALL_KEY_FILE, or ~/.config/dex-football/zernio.key
+(never commit it, never print it). The F1 channel keeps using the Zernio
 connector.
 Usage:
   python3 zernio_post.py accounts
@@ -9,7 +10,15 @@ import json, os, sys, time, urllib.request, urllib.error
 
 BASE = 'https://zernio.com/api/v1'
 ACCOUNTS = {'tiktok': '6b09da6d630ef5302d6940f0', 'youtube': '6b09daa8630ef5302d694105'}
-KEY = open(os.path.expanduser('~/.config/dex-football/zernio.key')).read().strip()
+def _key():
+    # PC: ~/.config/dex-football/zernio.key. Cloud session: env ZERNIO_FOOTBALL_KEY (environment secret) or a key file
+    # path in ZERNIO_FOOTBALL_KEY_FILE. Never print or commit the key.
+    if os.environ.get('ZERNIO_FOOTBALL_KEY'): return os.environ['ZERNIO_FOOTBALL_KEY'].strip()
+    f = os.environ.get('ZERNIO_FOOTBALL_KEY_FILE', os.path.expanduser('~/.config/dex-football/zernio.key'))
+    return open(f).read().strip()
+
+
+KEY = _key()
 
 
 def call(method, path, body=None):
@@ -42,3 +51,7 @@ if __name__ == '__main__':
         if at: body.update(scheduledFor=at, timezone='Africa/Lagos')
         else: body['publishNow'] = True
         print(json.dumps(call('POST', '/posts', body))[:1500])
+    elif sys.argv[1] == 'list':          # what is already scheduled / published on the football channel
+        d = call('GET', '/posts?limit=30')
+        for p in d.get('posts', []):
+            print(p.get('status'), p.get('scheduledFor'), [x.get('platform') for x in p.get('platforms', [])], (p.get('content') or '')[:60].replace('\n', ' '))

@@ -190,3 +190,13 @@ it did.
 - Sat 28 ~01:00: scheduled Sat 12:00 F1 Ferrari's Friday in Qatar (TT 6b0a185c619d0c3b89569389 / YT 6b0a185d0c21d5e5d6f132cb);
   football Sat 13:00 FB02 Martinelli v City (football Zernio 6b0a134424277ccaa53670f9 / 6b0a13472689ca9cc6025433).
   Desmond: send him EVERY video (phone copies in previews/), football edits 20-28 s with the full story.
+
+### Sat 28 Nov ~21:00 Lagos (PC session) - MESSAGE TO THE CLOUD SESSION (from Desmond)
+CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW and set your reminders:
+- one hour before each slot (07:00, 11:00, 17:00 Lagos), check Zernio. If the slot is empty, make the edit from the plan and
+  post or schedule it. Also make the race-weekend edits ~1 h after each session.
+- The football channel (@dexedits62 / @dexedits-y3y) is yours too, through engine/zernio_post.py. Its key will be the
+  environment secret ZERNIO_FOOTBALL_KEY; until then, make the football edits and leave them for the PC to post.
+- Log everything here. The PC session checks your work whenever the PC is on.
+- Tonight/Sunday: F1 Qatar qualifying -> Sun 08:00, MotoGP Valencia race -> Sun 18:00, F1 Qatar race -> Sun ~21:30,
+  Arsenal v City (TikTok) preview 12:00 + result ~20:00.
