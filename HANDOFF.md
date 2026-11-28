@@ -18,6 +18,8 @@ it did.
   YouTube highlights. Finished videos go in videos/ (GitHub raw URL = the Zernio media URL).
 
 ## Status - newest on top
+- 23:45 Sat (cloud) Added .claude/settings.json: allow rules for the Zernio tools (create/update/get/list posts, validate media, comments list/read/reply, analytics, follower stats, account health) so scheduled checks never wait for an approval click (Desmond asked). Delete is NOT allowed automatically.
+
 ### Sat 28 Nov ~21:30 Lagos (cloud session)
 - 21:05 CREATED cloud reminders: daily slot check 06:53 / 10:53 / 16:53 Lagos (trig_015PRXFmuq8kJxYFoLWALJ3x), Sun 29 15:40 MotoGP Valencia race edit
   (trig_014DyEG3UEnUccTMwra8Qwwx), Sun 29 20:35 F1 Qatar race edit (trig_01MQZ66zSsrYGfPNkZqZaf1k).

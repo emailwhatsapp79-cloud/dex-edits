@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Zernio__posts_create",
+      "mcp__Zernio__posts_update",
+      "mcp__Zernio__posts_get",
+      "mcp__Zernio__posts_list",
+      "mcp__Zernio__validate_media",
+      "mcp__Zernio__comments_list_inbox_comments",
+      "mcp__Zernio__comments_get_inbox_post_comments",
+      "mcp__Zernio__comments_reply_to_inbox_post",
+      "mcp__Zernio__analytics_get_analytics",
+      "mcp__Zernio__analytics_get_daily_metrics",
+      "mcp__Zernio__accounts_get_follower_stats",
+      "mcp__Zernio__accounts_get_account_health"
+    ]
+  }
+}
