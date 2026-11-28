@@ -23,7 +23,7 @@ it did.
   (trig_014DyEG3UEnUccTMwra8Qwwx), Sun 29 20:35 F1 Qatar race edit (trig_01MQZ66zSsrYGfPNkZqZaf1k).
 - 21:20 RENDERED engine/edit_de_qatar26_russell_pole.py (13.8 s, song #163): Russell's 6th pole, a tenth clear of Antonelli, a week after Vegas.
   Source formula1.com 'Russell seals pole position' (1883132371857384368), 720p downscaled band. Files videos/2026-11-29-qatar26-russell-pole-25(-yt1440).mp4.
-- 21:30 SCHEDULED Sun 29 ~09:30 Lagos (08:30 UTC): YT 6b0b561e3df57006c1b17a1d / TT 6b0b562a6faf1ebad3e2725a. (Moving them to 08:00 was declined - left at 09:30.)
+- 21:30 SCHEDULED Sun 29 08:00 Lagos (07:00 UTC, moved from 09:30 at 23:35 on Desmond's OK): YT 6b0b561e3df57006c1b17a1d / TT 6b0b562a6faf1ebad3e2725a.
 - Sun 29 08:00 + 12:00 F1 slots and all football slots: still empty; the 06:53 / 10:53 checks will fill them.
 
 - Sat 28 Nov (cloud) Read CLOUD_RUNBOOK.md + new commits. Football key: ZERNIO_FOOTBALL_KEY is present in the cloud environment (env variable) and `engine/zernio_post.py list` works (sees the 4 football posts). Slot-check reminders NOT created yet - waiting for Desmond's OK (usage).
