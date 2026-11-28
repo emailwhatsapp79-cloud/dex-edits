@@ -5,6 +5,18 @@ Update this file after every analysis (newest section on top). Full per-post his
 Rule for the numbers: a post's views are only final after ~24 h. Re-pull before quoting a fresh post (Nov 17: the Vegas 2025
 TikTok read 69 views 15 min after posting and 1,566 views 3 h later).
 
+## Nov 28 ~20:45 - first football posts + last 2 days of F1 (Zernio + yt-dlp public counts)
+- FOOTBALL YOUTUBE: FB01 Arsenal v City "come for the king" (j4c8TIHzI38) BLOCKED WORLDWIDE - "claimed content by FA Premier
+  League" (Man City's own upload of PL match footage still matches). FB02 Martinelli v City (BJ11z4cyVxs) public but 4 views
+  after 7 h (no Shorts-feed reach). RULE: Premier League match footage = no YouTube. Use non-PL footage on YouTube
+  (pressers, interviews, training, club-made content, other leagues - test each), PL match moments TikTok-only.
+- FOOTBALL TIKTOK: both posts 0 views after 7-24 h - new account warm-up or held in review; check the TikTok app (Studio of
+  @dexedits62) for a "content under review / not eligible for For You" notice.
+- F1 channel: Pecco gravel (Fri 08) TikTok 3,510 / 18 saves / 3 follows (best TikTok of the week). Marquez retires YT 1,461 /
+  TT 245; Ferrari Friday Qatar YT 1,067 / TT 327; Leclerc react YT 1,602 / TT 455; Qatar millimetres YT 1,604 / TT 409.
+  Subs 137 (YouTube), TikTok 13 followers.
+- MISSED: Sat MotoGP qualifying + sprint edits (PC session was off midday).
+
 ## Nov 27 ~19:40 - week Nov 21-27 vs Nov 14-20 (Zernio + YouTube Studio)
 | | Nov 14-20 (20 posts) | Nov 21-27 (20 posts) | change |
 |---|---|---|---|
