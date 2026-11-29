@@ -18,6 +18,11 @@ it did.
   YouTube highlights. Finished videos go in videos/ (GitHub raw URL = the Zernio media URL).
 
 ## Status - newest on top
+- 11:05 Sun 29 (cloud check 12:00 slot) F1 channel was EMPTY -> made engine/edit_df_marquez_last_race.py (16.2 s, motogp.com free 1080p: final quali lap
+  'this is it, enjoy this moment' + 'of course he does... another showstopper', outro = Ducati crew farewell signs; song #05 Montagem Kali).
+  Files videos/2026-11-29-marquez-last-race-25(-yt1440).mp4. SCHEDULED 12:02 Lagos: YT 6b0bf88df29fb6171c65fd8e / TT 6b0bf890f4be4d165252846e.
+  Football 12:00: NOT made (no football source in the cloud yet, usage) - Arsenal v City preview still open for the PC / next check.
+
 - 06:55 Sun 29 (cloud check 08:00 slot) F1: filled (Russell pole YT 6b0b561e3df57006c1b17a1d / TT 6b0b562a6faf1ebad3e2725a, 07:00 UTC). Football: 08:00 not in FOOTBALL_PLAN (next = 10:00 Saturday controversy / Everton-Liverpool preview) -> the 10:53 check will make a 12:00 football post. Nothing created.
 
 - 23:45 Sat (cloud) Added .claude/settings.json: allow rules for the Zernio tools (create/update/get/list posts, validate media, comments list/read/reply, analytics, follower stats, account health) so scheduled checks never wait for an approval click (Desmond asked). Delete is NOT allowed automatically.
