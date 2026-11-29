@@ -18,6 +18,8 @@ it did.
   YouTube highlights. Finished videos go in videos/ (GitHub raw URL = the Zernio media URL).
 
 ## Status - newest on top
+- 06:55 Sun 29 (cloud check 08:00 slot) F1: filled (Russell pole YT 6b0b561e3df57006c1b17a1d / TT 6b0b562a6faf1ebad3e2725a, 07:00 UTC). Football: 08:00 not in FOOTBALL_PLAN (next = 10:00 Saturday controversy / Everton-Liverpool preview) -> the 10:53 check will make a 12:00 football post. Nothing created.
+
 - 23:45 Sat (cloud) Added .claude/settings.json: allow rules for the Zernio tools (create/update/get/list posts, validate media, comments list/read/reply, analytics, follower stats, account health) so scheduled checks never wait for an approval click (Desmond asked). Delete is NOT allowed automatically.
 
 ### Sat 28 Nov ~21:30 Lagos (cloud session)
