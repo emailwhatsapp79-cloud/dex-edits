@@ -18,6 +18,7 @@ it did.
   YouTube highlights. Finished videos go in videos/ (GitHub raw URL = the Zernio media URL).
 
 ## Status - newest on top
+- Sun 29 ~20:45 Lagos (cloud): F1 QATAR RACE edit DH "Qatar GP | Russell's win lost in the pits" (engine/edit_dh_qatar26_race.py, 20.2 s, formula1.com Brightcove pit-stop + Antonelli finish clips, 720p downscaled band, runs <8 s, song #112). POSTED DIRECTLY: YT 6b0c7fc93041f84e482b62d6 (yt1440) / TT 6b0c7fdb9835e41ddb7ecc0c. Story for Mon 30: Russell pit-stop debris + Lawson/Lindblad lap 1 + Antonelli 10 wins.
 - Sun 29 16:55 Lagos (cloud slot check 18:00): F1 channel FILLED (MotoGP Valencia DG, YT 6b0c3e5975c861be5d0421d3 / TT 6b0c3eb30a7976e95e777dc2, 17:00 UTC). Football channel EMPTY (nothing since Nov 28; no football source in the cloud) - left for the PC.
 - Sun 29 ~16:05 Lagos (cloud): MotoGP Valencia race edit DG "Marc's last race | P2 to sign off" (engine/edit_dg_marquez_last_race_p2.py, 14.9 s, rider-parade interview quote + paddock shots; race clips were VideoPass-locked). Scheduled 18:00 Lagos (17:00 UTC) F1 channel: YT 6b0c3e5975c861be5d0421d3 (yt1440) / TT 6b0c3eb30a7976e95e777dc2.
 - 11:05 Sun 29 (cloud check 12:00 slot) F1 channel was EMPTY -> made engine/edit_df_marquez_last_race.py (16.2 s, motogp.com free 1080p: final quali lap
