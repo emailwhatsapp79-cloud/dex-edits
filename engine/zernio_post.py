@@ -9,7 +9,7 @@ Without --at it publishes now. The connection here drops often, so every call re
 import json, os, sys, time, urllib.request, urllib.error
 
 BASE = 'https://zernio.com/api/v1'
-ACCOUNTS = {'tiktok': '6b09da6d630ef5302d6940f0', 'youtube': '6b09daa8630ef5302d694105'}
+ACCOUNTS = {'tiktok': '6b14455a7fd836ba893b20ce', 'youtube': '6b09daa8630ef5302d694105'}
 def _key():
     # PC: ~/.config/dex-football/zernio.key. Cloud session: env ZERNIO_FOOTBALL_KEY (environment secret) or a key file
     # path in ZERNIO_FOOTBALL_KEY_FILE. Never print or commit the key.
