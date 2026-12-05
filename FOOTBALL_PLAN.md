@@ -5,7 +5,10 @@ Accounts: TikTok @dexedits62 + YouTube @dexedits-y3y ("Dex edits"). They are on 
 youtube 6b09daa8630ef5302d694105. The F1 channel (@dex_edit0 / Dex Edits) keeps its own plan. The two run side by side.
 
 ## Rules (same engine and rules as F1: EDITING_RULES "NOV 17")
-- 15-20 s (25 max), cold open on the payoff, our captions, a beat outro and the end card.
+- FOOTBALL LENGTH (Desmond Nov 28: "too short, the story seems to be cutting off"): 20-28 s with the FULL story - set-up
+  (who, what's at stake), the build-up, the moment, the reaction/result. Never cut a commentary sentence or the play
+  mid-way. More short commentary pieces (each still < 8 s for Content ID), not fewer.
+- Cold open on the payoff, our captions, a beat outro and the end card.
 - Caption = hook + question + 👇, then "follow for a football edit every day ⚽" ("subscribe..." on YouTube).
 - STORY FIRST: a named star plus a stake ("Saka vs City, title on the line"). Controversy ("was it a penalty? 👇") works
   best. It was our TikTok winner for F1 too.
