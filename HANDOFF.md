@@ -235,3 +235,7 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
 - Football YouTube posts j4c8TIHzI38 + BJ11z4cyVxs DELETED (Desmond). The second channel becomes the MOVIE channel
   (/home/dex/Downloads/Movies edit: MOVIE_EDIT_RULES.md, engine/movie.py, _memes/clips = 707 reaction clips).
 - Rendering: Movies edit/engine/mv03_red_john_check.py (Red John v3) -> schedule on the movie channel (football Zernio key) + send preview.
+- Sat 5 Dec ~18:35: Desmond: DON'T POST Red John v3 yet - scheduled posts cancelled. Make v4 when the PC is back:
+  no "that was easy" insert (mood-matching inserts only), 15-20 s peak edit (cut every 2 beats, slow-mo), ONE song
+  (quiet under the scene, drop at the edit), branding FEJI EDITS. Movie channel = TikTok @feji_edit / YouTube fejiedits
+  (movie Zernio, engine/zernio_post.py). F1: Abu Dhabi race Sun 14:00 -> race edit; then Mon-Fri off-season posts.
