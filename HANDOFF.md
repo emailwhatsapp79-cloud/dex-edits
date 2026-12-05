@@ -228,3 +228,10 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
 - Log everything here. The PC session checks your work whenever the PC is on.
 - Tonight/Sunday: F1 Qatar qualifying -> Sun 08:00, MotoGP Valencia race -> Sun 18:00, F1 Qatar race -> Sun ~21:30,
   Arsenal v City (TikTok) preview 12:00 + result ~20:00.
+
+### Sat 5 Dec ~18:12 Lagos (PC session) - battery 10%, state saved
+- F1: Abu Dhabi quali "Hadjar first ever pole" (DW) PUBLISHED both F1 accounts (TT 6b14394505fb77fb7c5a6994 / YT 6b14394c8ffad9a268963750).
+  Sun: Abu Dhabi RACE (14:00 Lagos) -> race edit that evening. Then Mon-Fri off-season posts (OFFSEASON_PLAN.md).
+- Football YouTube posts j4c8TIHzI38 + BJ11z4cyVxs DELETED (Desmond). The second channel becomes the MOVIE channel
+  (/home/dex/Downloads/Movies edit: MOVIE_EDIT_RULES.md, engine/movie.py, _memes/clips = 707 reaction clips).
+- Rendering: Movies edit/engine/mv03_red_john_check.py (Red John v3) -> schedule on the movie channel (football Zernio key) + send preview.
