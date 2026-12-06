@@ -256,3 +256,8 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
   Mon-Fri F1 posts still to make (Abu Dhabi stories first, then 2026 controversies).
 - Movies: new engine Movies edit/engine/movie4.py (refs F24-F31). The .srt times are 2-5 s off the voice: MV08 (Mon 16:00) and
   MV10 (Tue 12:00) are scheduled with LATE captions and must be replaced before they post.
+
+### Sun 6 Dec ~23:55 Lagos (PC session)
+- F1 Mon 08:00 lap 1 Hadjar vs Antonelli SCHEDULED (TT 6b15e6904b0da572ca2079c4 / YT 6b15e691a77f856a9063905d). Mon 12:00 + 18:00 F1 EMPTY.
+- Movies Mon 16:00 = Hightower v2 (captions fixed). Tue 12:00 MV10 still the OLD version with late captions: replace with
+  Movies edit/engine/mv10b_jane_coffee.py. MV11 Cho finished (out/mv11_cho_swear.mp4), not scheduled, waiting for Desmond's yes.
