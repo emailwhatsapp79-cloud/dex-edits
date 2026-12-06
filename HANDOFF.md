@@ -259,7 +259,7 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
 
 ### Sun 6 Dec ~23:55 Lagos (PC session)
 - F1 Mon 08:00 lap 1 Hadjar vs Antonelli SCHEDULED (TT 6b15e6904b0da572ca2079c4 / YT 6b15e691a77f856a9063905d). Mon 12:00 + 18:00 F1 EMPTY.
-- Movies Mon 16:00 = Hightower v2 (captions fixed). Tue 12:00 MV10 still the OLD version with late captions: replace with
+- Movies Mon 16:00 = Hightower v2 (captions fixed). Tue 12:00 = MV10 v2 (replaced Mon 00:10), made by
   Movies edit/engine/mv10b_jane_coffee.py. MV11 Cho finished (out/mv11_cho_swear.mp4), not scheduled, waiting for Desmond's yes.
 - Mon 7 ~00:05: movies Mon 12:00 = MV11 Cho (replaced old Jane vs Erica MV07, removed). Desmond: old-style ones need redoing: MV07 (-> Tue 16:00)
   and MV09 Oversabi (posts Mon 20:00, old version still scheduled), with movie4.py.
