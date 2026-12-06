@@ -250,3 +250,9 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
   Tue 8: 12:00 MV10 Jane spiked coffee (16:00 + 20:00 still empty).
   Mon 7: 12:00 MV07 Jane transparent like glass, 16:00 MV08 Hightower aiming for his head, 20:00 MV09 Oversabi praying.
 - F1: Abu Dhabi race today 14:00 Lagos -> race edit tonight on the F1 accounts. Mon-Fri off-season posts still to make.
+
+### Sun 6 Dec ~22:05 Lagos (PC session)
+- F1 Abu Dhabi race "Max on lap 57" (DX) PUBLISHED: TT 6b15cd3a14a100dd8bbe86b2 / YT 6b15cd4251168605bcd80226. No race this week:
+  Mon-Fri F1 posts still to make (Abu Dhabi stories first, then 2026 controversies).
+- Movies: new engine Movies edit/engine/movie4.py (refs F24-F31). The .srt times are 2-5 s off the voice: MV08 (Mon 16:00) and
+  MV10 (Tue 12:00) are scheduled with LATE captions and must be replaced before they post.
