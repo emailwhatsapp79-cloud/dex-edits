@@ -263,3 +263,5 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
   Movies edit/engine/mv10b_jane_coffee.py. MV11 Cho finished (out/mv11_cho_swear.mp4), not scheduled, waiting for Desmond's yes.
 - Mon 7 ~00:05: movies Mon 12:00 = MV11 Cho (replaced old Jane vs Erica MV07, removed). Desmond: old-style ones need redoing: MV07 (-> Tue 16:00)
   and MV09 Oversabi (posts Mon 20:00, old version still scheduled), with movie4.py.
+- Mon 7 ~00:10: PC shutting down for the night. MORNING ORDER: F1 12:00 (ready by then), F1 18:00, Oversabi MV09 redo before 20:00, Jane vs Erica
+  MV07 redo -> Tue 16:00, then the F1 week. Race word times: work/src_abudhabi/race_words.json. Scene list: Movies edit/MOVIE_EDIT_RULES.md.
