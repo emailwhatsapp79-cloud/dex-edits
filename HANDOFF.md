@@ -239,3 +239,13 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
   no "that was easy" insert (mood-matching inserts only), 15-20 s peak edit (cut every 2 beats, slow-mo), ONE song
   (quiet under the scene, drop at the edit), branding FEJI EDITS. Movie channel = TikTok @feji_edit / YouTube fejiedits
   (movie Zernio, engine/zernio_post.py). F1: Abu Dhabi race Sun 14:00 -> race edit; then Mon-Fri off-season posts.
+
+### Sun 6 Dec ~08:30 Lagos (PC session) - movie channel 3/day, rules
+- Desmond: movie edits <=59 s on YouTube (Red John v3 over 60 s was BLOCKED for copyright), 3 movie posts a day, the aura
+  ending = ONLY the character the edit is about (other episodes OK), cuts beat on beat, lengths vary. Engine:
+  /home/dex/Downloads/Movies edit/engine/movie3.py (beat grid, RIFE slow-mo, per-shot source episode), rules in
+  Movies edit/MOVIE_EDIT_RULES.md. Check every ending shot BY EYE before rendering (pickshots.py only snaps +-0.6 s).
+- Movie channel (football Zernio key, engine/zernio_post.py) scheduled:
+  Sun 6: 12:00 MV05 Jane ARREST ME, 16:00 MV06 Lisbon so was mine, 20:00 MV04 Jane fire alarm (YT = 55 s cut).
+  Mon 7: 12:00 MV07 Jane transparent like glass, 16:00 MV08 Hightower aiming for his head. 20:00 still EMPTY.
+- F1: Abu Dhabi race today 14:00 Lagos -> race edit tonight on the F1 accounts. Mon-Fri off-season posts still to make.
