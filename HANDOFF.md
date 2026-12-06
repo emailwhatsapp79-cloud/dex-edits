@@ -247,5 +247,5 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
   Movies edit/MOVIE_EDIT_RULES.md. Check every ending shot BY EYE before rendering (pickshots.py only snaps +-0.6 s).
 - Movie channel (football Zernio key, engine/zernio_post.py) scheduled:
   Sun 6: 12:00 MV05 Jane ARREST ME, 16:00 MV06 Lisbon so was mine, 20:00 MV04 Jane fire alarm (YT = 55 s cut).
-  Mon 7: 12:00 MV07 Jane transparent like glass, 16:00 MV08 Hightower aiming for his head. 20:00 still EMPTY.
+  Mon 7: 12:00 MV07 Jane transparent like glass, 16:00 MV08 Hightower aiming for his head, 20:00 MV09 Oversabi praying.
 - F1: Abu Dhabi race today 14:00 Lagos -> race edit tonight on the F1 accounts. Mon-Fri off-season posts still to make.
