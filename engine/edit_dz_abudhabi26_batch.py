@@ -8,6 +8,9 @@ T = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath
 V = glob.glob(os.path.join(SRC, '**', '*gYVEQWkpIMA*.mp4'), recursive=True)[0]
 F = {f'x{x}': (V, f'crop=1080:1080:{x}:0') for x in range(300, 841, 20)}
 v = lambda x, a, b, words, pic=None: dict(type='voice', k=f'x{x}', a=a, b=b, words=words, **({'pic': (f'x{x}', pic)} if pic else {}))
+R = glob.glob(os.path.join(SRC, '**', '*LRkncdPXkcw].mp4'), recursive=True); R = R[0] if R else V      # 'Drivers React After The Race'
+F.update({f'm{x}': (R, f'crop=1080:1080:{x}:0') for x in range(0, 841, 10)})
+w = lambda x, a, b, words, pic=None: dict(type='voice', k=f'm{x}', a=a, b=b, words=words, **({'pic': pic} if pic else {}))
 EDITS = dict(
     max_antonelli=dict(song='close_eyes_dvrst.mp3', drop=40.02, title='ABU DHABI GP|MAX VS ANTONELLI, 3 PASSES IN ONE LAP', segs=[
         v(620, 326.4, 332.3, [(326.48, 'MAX VERSTAPPEN TO THE INSIDE'), (327.96, 'OF KIMI ANTONELLI'), (329.74, 'VERSTAPPEN TO THIRD PLACE')]),
@@ -43,6 +46,14 @@ EDITS = dict(
         v(420, 246.1, 249.95, [(246.16, 'LOOKING FOR THIRD PLACE'), (247.88, 'THAT COULD TURN INTO VICTORY')]),
         v(420, 250.2, 256.2, [(250.26, 'AND THE MERCEDES'), (251.04, 'IS MOVING AHEAD'), (252.22, 'KIMI ANTONELLI'), (253.86, 'GETS PAST MAX VERSTAPPEN')])],
         outro=[('x480', 261.0), ('x420', 239.5), ('x520', 253.6), ('x420', 248.8), ('x480', 261.0, 0.6)]),
+    max_gp=dict(song='another_love_tom_odell.mp3', drop=103.62, title='MAX AFTER ABU DHABI|HIS FINAL RACE WITH GP', segs=[
+        w(720, 4.8, 7.5, [(5.24, "KNOWING THAT IT'S"), (6.3, 'MY FINAL RACE WITH GP')]),
+        w(720, 13.8, 15.5, [(13.86, "I'M NORMALLY NOT EMOTIONAL")], ('m720', 24.0)),
+        w(720, 20.15, 23.15, [(20.2, 'BUT I PROMISED MY FAMILY')]),
+        w(720, 23.15, 25.3, [(23.2, 'I WAS GOING TO WIN THE RACE'), (24.5, 'THIS WEEKEND FOR THEM')], ('x560', 432.4)),
+        w(150, 61.2, 64.6, [(61.28, 'WE NEVER GIVE UP'), (62.28, 'WE KEEP PUSHING EACH OTHER')], ('m150', 57.6)),
+        w(720, 65.3, 71.05, [(65.56, 'WE END UP WINNING'), (66.62, 'OUR FIRST RACE TOGETHER'), (67.52, 'AND THE LAST ONE'), (69.42, "IT'S PERFECT"), (70.24, "IT'S A PERFECT ENDING")])],
+        outro=[('m690', 18.6), ('m150', 60.0), ('x560', 434.0), ('m760', 63.6), ('m230', 16.0, 0.6)]),
 )
 if __name__ == '__main__':
     n = sys.argv[1]; e = EDITS[n]; L = sum(s['b'] - s['a'] for s in e['segs'])
