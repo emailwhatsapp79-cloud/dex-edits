@@ -271,3 +271,4 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
 - F1 Tue 8: 08:00 Russell dive, 12:00 pit stop, 18:00 Norris lost 2 places - all SCHEDULED (engine/edit_dz_abudhabi26_batch.py).
 - Movies Tue 8: 12:00 spiked coffee, 16:00 Jane vs Erica v2 (rendering, mv07b), 20:00 Oversabi "strongest women" (comedy4.py) SCHEDULED.
 - Upload helper: engine/push_wait.sh <files> (checks the file is really online).
+- Mon 7 Dec ~22:40: COMMENTS answered on the F1 accounts up to Dec 7 (23 replies, Nov 22 - Dec 7). Movie channel has no comments yet. Next time start from Dec 7 22:40.
