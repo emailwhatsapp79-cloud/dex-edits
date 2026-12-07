@@ -273,3 +273,4 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
 - Upload helper: engine/push_wait.sh <files> (checks the file is really online).
 - Mon 7 Dec ~22:40: COMMENTS answered on the F1 accounts up to Dec 7 (23 replies, Nov 22 - Dec 7). Movie channel has no comments yet. Next time start from Dec 7 22:40.
 - Mon 7 Dec ~23:05: F1 Wed 9 Dec FULL (08:00 max_russell, 12:00 antonelli_onboard, 18:00 max_gp). Movies Tue full; Movies Wed 9 EMPTY: next = Cho in command (S3E17 ~181 s).
+- Mon 7 Dec ~23:40: Movies Wed 12:00 = MV13 Cho in charge SCHEDULED. Wed 16:00 + 20:00 movies EMPTY.

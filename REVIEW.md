@@ -13,3 +13,4 @@ send ONLY the ones without ✅. A video that is changed after its ✅ loses it a
 | F1 Wed 9 Dec 08:00 | Max gets Russell with sparks flying | videos/2026-12-09-abudhabi-max-russell.mp4 | Dec 7 | |
 | F1 Wed 9 Dec 12:00 | Onboard: Antonelli hunts down Max | videos/2026-12-09-abudhabi-antonelli-onboard.mp4 | Dec 7 | |
 | F1 Wed 9 Dec 18:00 | Max's final race with GP | videos/2026-12-09-abudhabi-max-gp.mp4 | Dec 7 | |
+| Movies Wed 9 Dec 12:00 | The day Cho became the boss | videos/2026-12-09-mv13-cho-in-charge.mp4 | Dec 7 | |
