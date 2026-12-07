@@ -9,4 +9,4 @@ send ONLY the ones without ✅. A video that is changed after its ✅ loses it a
 | F1 Tue 8 Dec 18:00 | Norris lost 2 places in 2 laps | videos/2026-12-08-abudhabi-norris-200.mp4 | Dec 7 | ✅ Dec 7 |
 | Movies Tue 8 Dec 12:00 | Spiked coffee (Jane) | videos/2026-12-08-mv10b-jane-coffee.mp4 | Dec 7 | ✅ Dec 7 |
 | Movies Tue 8 Dec 16:00 | Jane vs Erica v2 | rendering | no | |
-| Movies Tue 8 Dec 20:00 | Oversabi strongest women v2 (aura ending) | rendering | no | |
+| Movies Tue 8 Dec 20:00 | Oversabi strongest women v2 (aura ending) | videos/2026-12-08-mv12b-oversabi-strongest.mp4 | Dec 7 (v2) | |
