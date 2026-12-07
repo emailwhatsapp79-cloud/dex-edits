@@ -1,0 +1,36 @@
+"""DZ - Abu Dhabi 2026 race stories (Mon 7 Dec batch). python3 edit_dz_abudhabi26_batch.py <max_antonelli|russell_dive|pit_stop|norris_200>
+Source: F1 'Race Highlights | 2026 Abu Dhabi GP' (gYVEQWkpIMA), whisper word times. Unbroken runs stay under ~9 s (Content ID)."""
+import os, sys, glob
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import master
+S = os.environ.get('SCRATCH', '/tmp'); SRC = os.environ['SRC']
+T = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'dex-edits-assets', 'songs', 'trend')
+V = glob.glob(os.path.join(SRC, '**', '*gYVEQWkpIMA*.mp4'), recursive=True)[0]
+F = {f'x{x}': (V, f'crop=1080:1080:{x}:0') for x in range(300, 841, 20)}
+v = lambda x, a, b, words, pic=None: dict(type='voice', k=f'x{x}', a=a, b=b, words=words, **({'pic': (f'x{x}', pic)} if pic else {}))
+EDITS = dict(
+    max_antonelli=dict(song='close_eyes_dvrst.mp3', drop=40.02, title='ABU DHABI GP|MAX VS ANTONELLI, 3 PASSES IN ONE LAP', segs=[
+        v(620, 326.4, 332.3, [(326.48, 'MAX VERSTAPPEN TO THE INSIDE'), (327.96, 'OF KIMI ANTONELLI'), (329.74, 'VERSTAPPEN TO THIRD PLACE')]),
+        v(520, 337.8, 345.0, [(337.88, 'ANTONELLI WILL WANT IT BACK'), (339.24, 'IMMEDIATELY'), (342.3, 'UP TO 200 MILES PER HOUR'), (344.1, 'AND BACK AHEAD!')]),
+        v(420, 350.6, 355.95, [(350.68, 'CAN VERSTAPPEN COME BACK?'), (352.84, 'HERE WE GO'), (353.6, 'TO THE INSIDE'), (355.26, "HE'S GOT THE PLACE")]),
+        v(480, 356.6, 359.8, [(356.7, 'TURN 12 BELONGS TO'), (358.86, 'MAX VERSTAPPEN')], 358.9)],
+        outro=[('x500', 334.0), ('x620', 323.1), ('x480', 345.0), ('x420', 352.9), ('x440', 311.0, 0.6)]),
+    russell_dive=dict(song='neon_blade_moondeity.mp3', drop=24.85, title='ABU DHABI GP|RUSSELL SENDS IT ON HADJAR', segs=[
+        v(420, 150.0, 151.75, [(150.08, "HE'S CLOSING, HE'S CLOSING")]),
+        v(560, 154.3, 161.95, [(154.36, 'LATE DIVE BOMB MOVE'), (155.76, 'TO THE INSIDE'), (156.78, 'LOCK UP, MAKES THE CORNER'), (158.36, 'CAN HE STAY AHEAD?'), (160.48, 'WELL OFF THE ROAD GOES HADJAR')]),
+        v(480, 169.1, 172.75, [(169.16, 'NOW HE TRIES THE INSIDE LINE'), (171.1, "HADJAR WON'T GIVE IT UP")]),
+        v(420, 183.95, 186.95, [(184.02, 'ROOM FOR RUSSELL THIS TIME'), (185.94, 'HE GETS THE APEX FIRST')]),
+        v(640, 187.7, 191.95, [(187.76, 'HADJAR IS PASSED'), (189.1, 'BY GEORGE RUSSELL'), (190.1, 'WHO MOVES UP TO FIFTH')])],
+        outro=[('x560', 161.0), ('x520', 174.0), ('x420', 183.0), ('x480', 170.0), ('x480', 190.0, 0.6)]),
+    pit_stop=dict(song='rave_dxrk.mp3', drop=32.02, title='ABU DHABI GP|ONE PIT STOP CHANGED THE RACE', segs=[
+        v(500, 119.7, 124.4, [(119.78, "ANTONELLI'S IN"), (120.7, "AND HADJAR'S IN JUST BEHIND"), (122.74, "IT'S GOING TO COMPROMISE HIM")]),
+        v(480, 124.45, 128.95, [(124.54, 'THAT COULD CHANGE EVERYTHING'), (126.22, 'HE HAD TO WAIT'), (127.36, 'BECAUSE OF THE PIT BOXES')]),
+        v(520, 136.45, 138.65, [(136.5, 'LOOK OUT THE WINDOW'), (137.48, 'WHERE IS MAX VERSTAPPEN?')], 139.6),
+        v(520, 142.5, 148.4, [(142.58, "HERE'S ANTONELLI"), (143.66, 'WE WAIT FOR THE REVEAL'), (146.06, 'MAX VERSTAPPEN'), (146.98, 'GETS THE NET LEAD')])],
+        outro=[('x560', 128.0), ('x560', 126.0), ('x440', 123.5), ('x620', 324.0), ('x440', 311.0, 0.6)]),
+)
+if __name__ == '__main__':
+    n = sys.argv[1]; e = EDITS[n]; L = sum(s['b'] - s['a'] for s in e['segs'])
+    c = dict(name='ad26_' + n, files=F, song=os.path.join(T, e['song']), song_in=e['drop'] - L, title=e['title'], banner_in=0.2, segments=e['segs'] + [dict(type='outro', shots=e['outro'])])
+    out, total = master.render(dict(c, fps=25), S, os.path.join(S, 'out', f'dz_{n}.mp4')); print(out, f'total {total:.1f}s', flush=True)
+    import look; look.yt1440(out, out.replace('.mp4', '_yt1440.mp4'))
