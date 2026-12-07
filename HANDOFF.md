@@ -265,3 +265,9 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
   and MV09 Oversabi (posts Mon 20:00, old version still scheduled), with movie4.py.
 - Mon 7 ~00:10: PC shutting down for the night. MORNING ORDER: F1 12:00 (ready by then), F1 18:00, Oversabi MV09 redo before 20:00, Jane vs Erica
   MV07 redo -> Tue 16:00, then the F1 week. Race word times: work/src_abudhabi/race_words.json. Scene list: Movies edit/MOVIE_EDIT_RULES.md.
+
+### Mon 7 Dec ~21:35 Lagos (PC session) - Tuesday is filled
+- F1 posted Mon ~20:55: Max vs Antonelli 3 passes (TT 6b170ef7ed0481bc05c3ff7b / YT 6b170f0041d3770884c98be5). Mon 12:00 + 18:00 were missed (PC off).
+- F1 Tue 8: 08:00 Russell dive, 12:00 pit stop, 18:00 Norris lost 2 places - all SCHEDULED (engine/edit_dz_abudhabi26_batch.py).
+- Movies Tue 8: 12:00 spiked coffee, 16:00 Jane vs Erica v2 (rendering, mv07b), 20:00 Oversabi "strongest women" (comedy4.py) SCHEDULED.
+- Upload helper: engine/push_wait.sh <files> (checks the file is really online).
