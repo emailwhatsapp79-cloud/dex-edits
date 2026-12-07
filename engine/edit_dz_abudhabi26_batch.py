@@ -28,6 +28,12 @@ EDITS = dict(
         v(520, 136.45, 138.65, [(136.5, 'LOOK OUT THE WINDOW'), (137.48, 'WHERE IS MAX VERSTAPPEN?')], 139.6),
         v(520, 142.5, 148.4, [(142.58, "HERE'S ANTONELLI"), (143.66, 'WE WAIT FOR THE REVEAL'), (146.06, 'MAX VERSTAPPEN'), (146.98, 'GETS THE NET LEAD')])],
         outro=[('x560', 128.0), ('x560', 126.0), ('x440', 123.5), ('x620', 324.0), ('x440', 311.0, 0.6)]),
+    norris_200=dict(song='vortexsonico_hxi.mp3', drop=26.35, title='ABU DHABI GP|NORRIS LOST 2 PLACES IN 2 LAPS', segs=[
+        v(420, 384.6, 389.9, [(384.66, 'NORRIS NEEDS THIS BACK'), (385.78, 'HE NEEDS IT BACK NOW'), (388.44, 'CAN HE GET IT BACK?')]),
+        v(440, 394.2, 399.95, [(394.26, 'AROUND THE OUTSIDE INTO TURN 9'), (396.74, 'THAT WAS LATE ON THE BRAKES'), (398.3, 'CAN NORRIS COME BACK?'), (399.6, 'NO!')]),
+        v(440, 400.35, 402.5, [(400.42, 'HOW DID VERSTAPPEN'), (401.58, 'SLOW THAT DOWN?')]),
+        v(480, 412.05, 418.95, [(412.1, "NORRIS CAN'T GO LATE ON THE BRAKES"), (414.28, 'ANTONELLI DOES!'), (416.24, 'A SPECTACULAR END'), (417.76, 'TO THE GRAND PRIX')])],
+        outro=[('x420', 383.9), ('x480', 394.0), ('x520', 406.3), ('x480', 417.7), ('x440', 399.0, 0.6)]),
 )
 if __name__ == '__main__':
     n = sys.argv[1]; e = EDITS[n]; L = sum(s['b'] - s['a'] for s in e['segs'])
