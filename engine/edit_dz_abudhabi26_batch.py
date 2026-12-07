@@ -34,6 +34,15 @@ EDITS = dict(
         v(440, 400.35, 402.5, [(400.42, 'HOW DID VERSTAPPEN'), (401.58, 'SLOW THAT DOWN?')]),
         v(480, 412.05, 418.95, [(412.1, "NORRIS CAN'T GO LATE ON THE BRAKES"), (414.28, 'ANTONELLI DOES!'), (416.24, 'A SPECTACULAR END'), (417.76, 'TO THE GRAND PRIX')])],
         outro=[('x420', 383.9), ('x480', 394.0), ('x520', 406.3), ('x480', 417.7), ('x440', 399.0, 0.6)]),
+    max_russell=dict(song='rave_dxrk.mp3', drop=32.02, title='ABU DHABI GP|MAX GETS RUSSELL WITH SPARKS FLYING', segs=[
+        v(440, 306.88, 308.55, [(306.93, 'TRYING TO GO THE LONG WAY ROUND')]),
+        v(480, 312.15, 319.95, [(312.2, 'CAN HE USE THE POWER?'), (313.46, 'YES HE CAN!'), (314.44, 'INSIDE LINE'), (315.44, 'ANOTHER MOVE INTO TURN 12'), (318.08, 'VERSTAPPEN UP TO FOURTH')])],
+        outro=[('x440', 311.0), ('x480', 313.2), ('x560', 319.0), ('x620', 324.0), ('x440', 310.9, 0.6)]),
+    antonelli_onboard=dict(song='neon_blade_moondeity.mp3', drop=24.85, title='ABU DHABI GP|ONBOARD: ANTONELLI HUNTS DOWN MAX', segs=[
+        v(420, 233.05, 239.0, [(233.1, "HERE'S THE CHANCE"), (234.12, 'FOR THE WORLD CHAMPION'), (235.5, 'KIMI ANTONELLI'), (236.58, 'FORCING A DEFENSIVE SHAPE'), (237.98, 'FROM MAX VERSTAPPEN')]),
+        v(420, 246.1, 249.95, [(246.16, 'LOOKING FOR THIRD PLACE'), (247.88, 'THAT COULD TURN INTO VICTORY')]),
+        v(420, 250.2, 256.2, [(250.26, 'AND THE MERCEDES'), (251.04, 'IS MOVING AHEAD'), (252.22, 'KIMI ANTONELLI'), (253.86, 'GETS PAST MAX VERSTAPPEN')])],
+        outro=[('x480', 261.0), ('x420', 239.5), ('x520', 253.6), ('x420', 248.8), ('x480', 261.0, 0.6)]),
 )
 if __name__ == '__main__':
     n = sys.argv[1]; e = EDITS[n]; L = sum(s['b'] - s['a'] for s in e['segs'])
