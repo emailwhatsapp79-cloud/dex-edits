@@ -279,3 +279,4 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
 - Tue 8 Dec ~08:10: MV14 Rigsby + father rendered (Movies edit/out/mv14_rigsby_father.mp4), shown to Desmond, NOT uploaded/scheduled. Known flaw: the scene cuts
   ~0.6 s before the hands actually clasp (last part should end ~2254.2). Desmond: start no new render until he says so. Films: Movies edit/movies/
   (Beyond Blood 1080P, Ghost Soldier 480P). Movies Wed 16:00 + 20:00 EMPTY.
+- Tue 8 Dec ~08:30: MV14 Rigsby SCHEDULED Movies Wed 16:00 (approved as is). Only Movies Wed 20:00 is EMPTY: next = Beyond Blood (transcribe first). PC suspended.
