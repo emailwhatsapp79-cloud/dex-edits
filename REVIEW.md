@@ -14,3 +14,4 @@ send ONLY the ones without ✅. A video that is changed after its ✅ loses it a
 | F1 Wed 9 Dec 12:00 | Onboard: Antonelli hunts down Max | videos/2026-12-09-abudhabi-antonelli-onboard.mp4 | Dec 8 | ✅ Dec 8 |
 | F1 Wed 9 Dec 18:00 | Max's final race with GP | videos/2026-12-09-abudhabi-max-gp-v2.mp4 | Dec 8 (v2) | ✅ Dec 8 |
 | Movies Wed 9 Dec 12:00 | The day Cho became the boss | videos/2026-12-09-mv13b-cho-the-boss.mp4 | Dec 8 (v2) | ✅ Dec 8 ("manageable, more okay") |
+| Movies Wed 9 Dec 16:00 (NOT scheduled yet) | Rigsby and his father | Movies edit/out/mv14_rigsby_father.mp4 | Dec 8 | |
