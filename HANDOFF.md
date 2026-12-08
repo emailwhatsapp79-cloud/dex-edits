@@ -275,3 +275,4 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
 - Mon 7 Dec ~23:05: F1 Wed 9 Dec FULL (08:00 max_russell, 12:00 antonelli_onboard, 18:00 max_gp). Movies Tue full; Movies Wed 9 EMPTY: next = Cho in command (S3E17 ~181 s).
 - Mon 7 Dec ~23:40: Movies Wed 12:00 = MV13 Cho in charge SCHEDULED. Wed 16:00 + 20:00 movies EMPTY.
 - Tue 8 Dec ~05:50: F1 Wed 18:00 = Max + GP v2 (calm ending, TT 6b178b2b2fb21d0fbc87b58c / YT 6b178b2c5b52196b8613e40d). Cho boss v2 rendering (mv13b) to replace Movies Wed 12:00.
+- Tue 8 Dec ~06:45: Movies Wed 12:00 = MV13 v2 Cho the boss (full story, 51 s). Wed 16:00 + 20:00 movies still EMPTY.
