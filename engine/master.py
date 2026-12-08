@@ -102,6 +102,24 @@ def render(cfg, scratch, out):
                     put(img)
                 if sh.get('count') is not None: pos_prev = sh['count']
                 t_edit += d
+        elif seg['type'] == 'outro' and seg.get('calm'):
+            # CALM ending (Desmond, Dec 8: the sad Max + GP edit's ending 'looks rushed'): for emotional edits. shots=[(k, t, seconds)], half-speed
+            # from the real 50 fps footage, slow push-in, shots melt into each other (0.5 s), no whips/flashes; last one fades out.
+            X = 0.5; tail = None; N = len(seg['shots'])
+            for i, (k, t0, d) in enumerate(seg['shots']):
+                path, vf = F[k]; nx = round(X * fps); n = round(d * fps); src = read(path, vf, t0, (n + nx) / 50 + 0.1, 50); ln = len(src) - 1
+                fr = lambda j: hype.zoom(src[min(j, ln)], 1.01 + 0.07 * j / (n + nx))
+                for j in range(n):
+                    f = fr(j)
+                    if i == 0 and j < 8: f = (f * (0.35 + 0.65 * j / 8)).astype(np.uint8)
+                    if tail is not None and j < nx: u = (j + 1) / (nx + 1); u = u * u * (3 - 2 * u); f = (tail[j] * (1 - u) + f * u).astype(np.uint8)
+                    if i == N - 1 and n - j < 12: f = (f * ((n - j) / 12)).astype(np.uint8)
+                    put(Image.fromarray(np.ascontiguousarray(f)).convert('RGBA'))
+                tail = np.stack([fr(n + j) for j in range(nx)]).astype(np.float32) if i < N - 1 else None
+                t_edit += n / fps
+            n = round(seg.get('card', 1.6) * fps)
+            for j in range(n): put(Image.fromarray(hype.endcard(j / fps)).convert('RGBA'))
+            t_edit += n / fps
         elif seg['type'] == 'outro':
             # Desmond, Nov 15: after the last words, 4-5 s of action cut on the music, then the end card.
             # Nov 15 (2): a NEW clip on EVERY beat (drifts, smoke, burnouts, overtakes), each landing with a different

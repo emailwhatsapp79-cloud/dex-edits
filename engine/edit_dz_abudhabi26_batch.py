@@ -53,10 +53,10 @@ EDITS = dict(
         w(720, 23.15, 25.3, [(23.2, 'I WAS GOING TO WIN THE RACE'), (24.5, 'THIS WEEKEND FOR THEM')], ('x560', 432.4)),
         w(150, 61.2, 64.6, [(61.28, 'WE NEVER GIVE UP'), (62.28, 'WE KEEP PUSHING EACH OTHER')], ('m150', 57.6)),
         w(720, 65.3, 71.05, [(65.56, 'WE END UP WINNING'), (66.62, 'OUR FIRST RACE TOGETHER'), (67.52, 'AND THE LAST ONE'), (69.42, "IT'S PERFECT"), (70.24, "IT'S A PERFECT ENDING")])],
-        outro=[('m690', 18.6), ('m150', 60.0), ('x560', 434.0), ('m760', 63.6), ('m230', 16.0, 0.6)]),
+        calm=[('m150', 60.2, 2.4), ('x300', 454.4, 2.2), ('m690', 18.2, 2.4), ('m760', 62.3, 2.2), ('m230', 14.4, 3.4)]),
 )
 if __name__ == '__main__':
     n = sys.argv[1]; e = EDITS[n]; L = sum(s['b'] - s['a'] for s in e['segs'])
-    c = dict(name='ad26_' + n, files=F, song=os.path.join(T, e['song']), song_in=e['drop'] - L, title=e['title'], banner_in=0.2, segments=e['segs'] + [dict(type='outro', shots=e['outro'])])
+    c = dict(name='ad26_' + n, files=F, song=os.path.join(T, e['song']), song_in=e['drop'] - L, title=e['title'], banner_in=0.2, segments=e['segs'] + [dict(type='outro', calm=True, shots=e['calm']) if 'calm' in e else dict(type='outro', shots=e['outro'])])
     out, total = master.render(dict(c, fps=25), S, os.path.join(S, 'out', f'dz_{n}.mp4')); print(out, f'total {total:.1f}s', flush=True)
     import look; look.yt1440(out, out.replace('.mp4', '_yt1440.mp4'))
