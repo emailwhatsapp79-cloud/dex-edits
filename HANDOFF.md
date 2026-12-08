@@ -280,3 +280,4 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
   ~0.6 s before the hands actually clasp (last part should end ~2254.2). Desmond: start no new render until he says so. Films: Movies edit/movies/
   (Beyond Blood 1080P, Ghost Soldier 480P). Movies Wed 16:00 + 20:00 EMPTY.
 - Tue 8 Dec ~08:30: MV14 Rigsby SCHEDULED Movies Wed 16:00 (approved as is). Only Movies Wed 20:00 is EMPTY: next = Beyond Blood (transcribe first). PC suspended.
+- Tue 8 Dec ~23:30: Movies Wed 20:00 = MV15 Beyond Blood custody (57.7 s, TT 6b18844b5736213667f3a055 / YT 6b18844eb09dfb6b85794588), sent to Desmond, not inspected yet. PC disk had read errors tonight: scripts backed up, render to /dev/shm. NEXT: Ghost Soldier (transcript running) + all Thursday 10 Dec slots are EMPTY (F1 and movies).
