@@ -60,7 +60,7 @@ environment settings, like the Gemini key) - engine/zernio_post.py reads it from
 football edits, push them to videos/, and write in HANDOFF.md "football ready, not posted: key missing" so the PC posts them.
 
 ## 6. Rules that cost us views (read ANALYSIS.md)
-- F1 edits 15-20 s (25 max); FOOTBALL 20-28 s with the FULL story (set-up, build-up, moment, reaction) - never cut a sentence.
+- F1 edits ~20-30 s is normal (35 max, Desmond Dec 9: "increase it"), full story + reaction; FOOTBALL 20-28 s with the FULL story (set-up, build-up, moment, reaction) - never cut a sentence.
 - Content ID: no single continuous run of F1/MotoGP/league footage longer than ~8 s; never the race start as one long piece.
 - FOOTBALL: Premier League match footage gets BLOCKED on YouTube (FA Premier League claim) -> PL match moments go to TikTok
   only; YouTube football = other leagues, pressers, interviews, training, club-made content.

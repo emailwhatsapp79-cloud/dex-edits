@@ -8,7 +8,7 @@ instrumental 90-125 BPM (Desmond Nov 21: Purple Rain was 'too moody'), a cinemat
 when cropped to 9:16 (<=1.4x upscale): onboards, pit-lane / garage cameras, team 4K social clips - not wide TV shots.
 
 ## NOV 17 RULES (Desmond approved, from YouTube Studio + TikTok Studio data, ANALYSIS.md) - read first, they override Nov 15
-1. LENGTH: 15-20 s (25 s hard max, ending + card included). The 5 biggest Shorts of the month are 13-23 s (33.2K, 16.6K,
+1. LENGTH: F1 ~20-30 s is normal, 35 s max incl. ending + card (raised by Desmond Dec 9; was 15-20 s, 25 max). The 5 biggest Shorts of the month are 13-23 s (33.2K, 16.6K,
    9.9K, 7.0K, 5.9K); the 25-59 s story cuts sit at 0.9-2.6K. A story keeps ONE or two commentary lines, not four.
 2. COLD OPEN ON THE PAYOFF: frame 1 is the most dramatic moment (the spin, the contact, the DSQ stamp, the flag) with a big
    text hook on it. Viewers leave at 0:01-0:02 on both platforms (TikTok DSQ avg 11.4 s, Kimi 8.0 s, Sandown 4.6 s).

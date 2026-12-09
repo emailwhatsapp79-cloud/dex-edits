@@ -22,7 +22,7 @@ NASCAR gets no YouTube reach (Content ID).
 | Feb 2027 | F1 2027 car launches + liveries | pure F1, every team, huge interest |
 | Feb 24-27 2027 | F1 pre-season testing, Bahrain | first laps of 2027 |
 
-## F1 without races (evergreen, 15-20 s each, controversy first)
+## F1 without races (evergreen, 20-30 s each, controversy first)
 - "2026's most controversial moments" - one per day, "whose fault? 👇" (the format of our 33K post).
 - Top 10 overtakes / crashes / radio moments of 2026, countdown style (#10 ... #1), one a day in December.
 - Driver of the year debate posts (Norris, Antonelli, Max): one stat + one moment + "who's yours? 👇".
