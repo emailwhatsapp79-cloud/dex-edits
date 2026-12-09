@@ -16,3 +16,4 @@ send ONLY the ones without ✅. A video that is changed after its ✅ loses it a
 | Movies Wed 9 Dec 12:00 | The day Cho became the boss | videos/2026-12-09-mv13b-cho-the-boss.mp4 | Dec 8 (v2) | ✅ Dec 8 ("manageable, more okay") |
 | Movies Wed 9 Dec 16:00 | Rigsby and his father | videos/2026-12-09-mv14-rigsby-father.mp4 | Dec 8 | ✅ Dec 8 ("nice") |
 | Movies Wed 9 Dec 20:00 | Beyond Blood: she raised his kids, he called her barren | videos/2026-12-09-mv15-beyond-blood.mp4 | Dec 8 | ✅ Dec 9 ("okay") |
+| Movies Thu 10 Dec 12:00 | Beyond Blood: she cross-examined her ex-husband | videos/2026-12-10-mv16-beyond-blood-court-general.mp4 | Dec 9 | waiting |
