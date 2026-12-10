@@ -21,3 +21,4 @@ send ONLY the ones without ✅. A video that is changed after its ✅ loses it a
 | F1 Thu 10 Dec 12:00 | Norris couldn't hold off Max | videos/2026-12-10-abudhabi-norris-defend.mp4 | Dec 9 | ✅ Dec 9 |
 | F1 Thu 10 Dec 18:00 | Piastri lost the win one lap from home | videos/2026-12-10-abudhabi-piastri-toast.mp4 | Dec 9 | ✅ Dec 9 |
 | Movies Thu 10 Dec 20:00 | Beyond Blood: she told him the baby isnt his (cold open) | videos/2026-12-10-mv17-beyond-blood-not-yours.mp4 | Dec 10 | waiting |
+| Movies Thu 10 Dec 16:00 | Mentalist: he made a dead man name his killer (cold open) | videos/2026-12-10-mv18-jane-candle.mp4 | Dec 10 | waiting |
