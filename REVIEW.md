@@ -26,3 +26,4 @@ send ONLY the ones without ✅. A video that is changed after its ✅ loses it a
 | F1 Fri 11 Dec 12:00 | Suzuka 2005: Alonso round the outside of Schumacher | videos/2026-12-11-flashback-alonso-130r.mp4 | Dec 10 | waiting |
 | F1 Fri 11 Dec 18:00 | Brazil 2016: Max's rain move on Rosberg | videos/2026-12-11-flashback-max-rain.mp4 | Dec 10 | waiting |
 | Movies Fri 11 Dec 12:00 | Mentalist: he pulled the trigger on Jane (no firing pin, cold open) | videos/2026-12-11-mv19-jane-firing-pin.mp4 | Dec 10 | waiting |
+| Movies Fri 11 Dec 16:00 | Mentalist: he never switched the horses (cold open) | videos/2026-12-11-mv20-jane-horses.mp4 | Dec 10 | waiting |
