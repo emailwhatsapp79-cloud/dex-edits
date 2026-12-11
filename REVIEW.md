@@ -34,3 +34,6 @@ send ONLY the ones without ✅. A video that is changed after its ✅ loses it a
 | Movies Sat 12 Dec 12:00 | Mentalist Christmas: she killed Santa (angel of death, cold open) | videos/2026-12-12-mv22-jane-angel-of-death.mp4 | Dec 11 | waiting |
 | Movies Sat 12 Dec 16:00 | Mentalist: the lie that hurt (pinprick, cold open) | videos/2026-12-12-mv23-jane-pinprick.mp4 | Dec 11 | waiting |
 | Movies Sat 12 Dec 20:00 | Mentalist: he faked her death (cabin, cold open, 58.5 s) | videos/2026-12-12-mv24-jane-cabin.mp4 | Dec 11 | waiting |
+| F1 Sun 13 Dec 08:00 | Norris on the grass past Leclerc, Monza 2021 (30 s) | videos/2026-12-13-os-norris-monza.mp4 | Dec 11 | waiting |
+| F1 Sun 13 Dec 12:00 | Russell's first Mercedes race, Sakhir 2020 (34 s) | videos/2026-12-13-os-russell-sakhir.mp4 | Dec 11 | waiting |
+| F1 Sun 13 Dec 18:00 | MotoGP: Marquez crash, injury, comeback (35 s) | videos/2026-12-13-os-marquez-back.mp4 | Dec 11 | waiting |
