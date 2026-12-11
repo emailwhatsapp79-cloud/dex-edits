@@ -33,3 +33,4 @@ send ONLY the ones without ✅. A video that is changed after its ✅ loses it a
 | F1 Sat 12 Dec 18:00 | Lindblad rookie start round Norris + Hamilton (36 s) | videos/2026-12-12-overtake-lindblad-start.mp4 | Dec 11 | waiting |
 | Movies Sat 12 Dec 12:00 | Mentalist Christmas: she killed Santa (angel of death, cold open) | videos/2026-12-12-mv22-jane-angel-of-death.mp4 | Dec 11 | waiting |
 | Movies Sat 12 Dec 16:00 | Mentalist: the lie that hurt (pinprick, cold open) | videos/2026-12-12-mv23-jane-pinprick.mp4 | Dec 11 | waiting |
+| Movies Sat 12 Dec 20:00 | Mentalist: he faked her death (cabin, cold open, 58.5 s) | videos/2026-12-12-mv24-jane-cabin.mp4 | Dec 11 | waiting |
