@@ -306,3 +306,7 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
 - Sun 13 18:00: Marquez post deleted (TT 6b1b9964..., YT 6b1b9968...), replaced by Max Brazil 2016 aura edit
   (videos/2026-12-13-max-brazil16-aura.mp4; TT 6b1dbde5de8959788b0204cf, YT 6b1dbde7ed22be1c47553761).
 - Sun 08:00 Norris + 12:00 Russell stay unless a better replacement is ready in time (Desmond's call).
+
+## Sat 12 Dec 23:59 (PC)
+- Red John MV27c put BACK for Sun 13 20:00 (Desmond), TT 6b1dd1539b3a79d652244901, YT 6b1dd1569b3a79d652244907.
+- Next: Lisbon edit (Movies edit/engine/mv28_*.py, source clip Movies edit/work_lisbon/). Transcripts done: S4E10-12.
