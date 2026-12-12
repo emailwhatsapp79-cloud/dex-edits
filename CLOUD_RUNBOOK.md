@@ -4,6 +4,16 @@ Desmond is often away (early mornings around 5-6 am he is usually not available)
 session runs both channels by itself, without waiting for him, and the PC session checks your work whenever the PC is on.
 Read this, CLAUDE.md, EDITING_RULES.md, ANALYSIS.md, FOOTBALL_PLAN.md, WEEK_NOV23.md and the end of HANDOFF.md first.
 
+## 0. NEW RULES FROM SUN 13 DEC 2026 (Desmond) - these override everything below
+- QUALITY OVER QUANTITY. At most ONE post a day per channel: F1 channel 18:00, movie channel 20:00 (Lagos). Empty slots are fine.
+  Do NOT fill slots with filler; the old "never leave a slot empty" rule is cancelled.
+- Every edit must pass the VIRAL CHECK before it is scheduled: watch it second by second and ask "if @f1edits.ae / @red_aeditz /
+  @grain.aep posted this exact video, would it blow up like their hits?" (see work/RESEARCH-2026-12-12.md in the PC notes).
+  If not: don't post it. Write the honest verdict in HANDOFF.md.
+- Movies: The Mentalist only, fresh scenes (Seasons 4-5 first), never a scene already posted; mix crime, genius, FUNNY and HAPPY
+  moments. Scene sound, main lines only, short pieces, full ending.
+- F1: tie to what people are talking about this week, or a trend; emotion and effects (tracking circle, reaction, glitch word).
+
 ## 1. Set your own reminders NOW (one per slot, all times Africa/Lagos = UTC+1)
 Every day, ONE HOUR BEFORE each slot, run a check:
 | Check at | For slot | Channel |
