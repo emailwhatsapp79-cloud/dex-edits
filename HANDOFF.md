@@ -299,3 +299,10 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
 - Fri 11 Dec ~08:00: F1 channel Sun 13 Dec scheduled (edit_ed_offseason_sun.py): 08:00 Norris Monza (TT 6b1b995c6a7fb5496e4266ec / YT 6b1b995fa6d0e8ffeb63d2ec), 12:00 Russell Sakhir (TT 6b1b9be39d7231d9f8fbb8e4 / YT 6b1b9be650623ba1d0e3ccba), 18:00 MotoGP Marquez comeback (TT 6b1b9964a6d0e8ffeb63d30b / YT 6b1b99685a4a3128f70435ea). Movies Sun rendering: MV25 S3E06 casket 12:00, MV26 S3E08 Rigsby count of three 16:00, MV27 Red John v4 (S3E23 finale, <=59 s) 20:00.
 - Sat 12 Dec ~21:00: research (work/RESEARCH-2026-12-12.md) -> new movie engine v5 (Movies edit/engine/movie5.py): scene sound only, glowing captions, story in order, consequence ending + 2 s logo. MV27b Red John v5 scheduled Sun 13 Dec 12:00 (TT 6b1da6731cc507f12cff8b35 / YT 6b1da678f47a9337a3eace95). Old MV25-27 never rendered (PC died), dropped. Cadence going to 1-2 posts/day per channel.
 - Sat 12 Dec late: Desmond said v5 'keeps cutting' -> MV27c re-cut in long continuous runs (movie5 now loads parts in 8 s chunks). Sun 12:00 MV27b posts deleted, replaced: TT 6b1daab67f584480b1c36c34 (79 s), YT 6b1daabb1496e568a8beca9e (58.8 s).
+
+## Sat 12 Dec 22:40 (PC)
+- Red John (MV27c) PULLED from Sun 12:00 at Desmond's request (deleted TT 6b1daab67f584480b1c36c34, YT 6b1daabb1496e568a8beca9e). No more Red John scenes.
+- New engine engine/f1aura.py (music only, beat cuts, punch zooms, drop flash, glitch words, slow-mo end, glow logo).
+- Sun 13 18:00: Marquez post deleted (TT 6b1b9964..., YT 6b1b9968...), replaced by Max Brazil 2016 aura edit
+  (videos/2026-12-13-max-brazil16-aura.mp4; TT 6b1dbde5de8959788b0204cf, YT 6b1dbde7ed22be1c47553761).
+- Sun 08:00 Norris + 12:00 Russell stay unless a better replacement is ready in time (Desmond's call).

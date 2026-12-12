@@ -37,4 +37,6 @@ send ONLY the ones without ✅. A video that is changed after its ✅ loses it a
 | F1 Sun 13 Dec 08:00 | Norris on the grass past Leclerc, Monza 2021 (30 s) | videos/2026-12-13-os-norris-monza.mp4 | Dec 11 | waiting |
 | F1 Sun 13 Dec 12:00 | Russell's first Mercedes race, Sakhir 2020 (34 s) | videos/2026-12-13-os-russell-sakhir.mp4 | Dec 11 | waiting |
 | F1 Sun 13 Dec 18:00 | MotoGP: Marquez crash, injury, comeback (35 s) | videos/2026-12-13-os-marquez-back.mp4 | Dec 11 | waiting |
-| Movie Sun 13 Dec 12:00 | MV27c Red John, research style, long continuous runs (TT 79 s / YT 58.8 s) | videos/2026-12-13-mv27c-red-john-tt.mp4 | Dec 12 | waiting |
+| Movie Sun 13 Dec 12:00 | MV27c (PULLED Sat 12 Dec) Red John, research style, long continuous runs (TT 79 s / YT 58.8 s) | videos/2026-12-13-mv27c-red-john-tt.mp4 | Dec 12 | waiting |
+
+| F1 Sun 13 Dec 18:00 | Max Brazil 2016 aura (f1aura) | https://raw.githubusercontent.com/emailwhatsapp79-cloud/dex-edits/main/videos/2026-12-13-max-brazil16-aura.mp4 | |
