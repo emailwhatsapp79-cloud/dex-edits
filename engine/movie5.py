@@ -7,6 +7,13 @@ cfg: name, src, parts=[(a, b) | (src, a, b) | (a, b, cx)], caps=[(a, b, 'text *k
 import os, subprocess, re, numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import movie4 as m4
+
+# GPU encode (Dec 13): Intel HD 520 Quick Sync via VAAPI is ~7x faster than libx264 on this laptop; falls back to the CPU elsewhere
+_GPU = os.path.exists('/dev/dri/renderD128') and os.environ.get('NO_GPU') != '1'
+def venc(q=17):
+    return (['-vaapi_device', '/dev/dri/renderD128', '-vf', 'format=nv12,hwupload', '-c:v', 'h264_vaapi', '-qp', str(q - 1)] if _GPU
+            else ['-c:v', 'libx264', '-crf', str(q), '-preset', 'medium', '-pix_fmt', 'yuv420p'])
+
 N, FPS, SR = m4.N, m4.FPS, m4.SR
 FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 LOGO = m4.FONT
@@ -63,7 +70,7 @@ def mood(f):                                     # darker, cooler, less saturate
 def render(c, out):
     os.makedirs(os.path.dirname(out), exist_ok=True); m4.SAFE[:] = c.get('safe', (0.0, 1.0))
     body = out[:-4] + '_body.mp4'
-    enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{N}x{N}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv420p', body], stdin=subprocess.PIPE)
+    enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{N}x{N}', '-r', str(FPS), '-i', '-', *venc(17), body], stdin=subprocess.PIPE)
     wm = Image.new('RGBA', (N, N), (0, 0, 0, 0)); ImageDraw.Draw(wm).text((N - 150, 1000), 'FEJI', font=ImageFont.truetype(LOGO, 32), fill=(255, 255, 255, 110))
     parts = [(p if isinstance(p[0], str) else (c['src'],) + tuple(p)) for p in c['parts']]
     vo, total = [], 0; last_i = len(parts) - 1
