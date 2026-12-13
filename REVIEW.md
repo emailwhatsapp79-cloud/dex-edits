@@ -40,3 +40,4 @@ send ONLY the ones without ✅. A video that is changed after its ✅ loses it a
 | Movie Sun 13 Dec 12:00 | MV27c (PULLED Sat 12 Dec) Red John, research style, long continuous runs (TT 79 s / YT 58.8 s) | videos/2026-12-13-mv27c-red-john-tt.mp4 | Dec 12 | waiting |
 
 | F1 Sun 13 Dec 18:00 | Max Brazil 2016 aura (f1aura) | https://raw.githubusercontent.com/emailwhatsapp79-cloud/dex-edits/main/videos/2026-12-13-max-brazil16-aura.mp4 | |
+| Movie Mon 14 Dec 20:00 | MV28 Lisbon sleeping together | https://raw.githubusercontent.com/emailwhatsapp79-cloud/dex-edits/main/videos/2026-12-14-mv28-lisbon-sleeping-together.mp4 | |

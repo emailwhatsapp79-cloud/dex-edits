@@ -310,3 +310,7 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
 ## Sat 12 Dec 23:59 (PC)
 - Red John MV27c put BACK for Sun 13 20:00 (Desmond), TT 6b1dd1539b3a79d652244901, YT 6b1dd1569b3a79d652244907.
 - Next: Lisbon edit (Movies edit/engine/mv28_*.py, source clip Movies edit/work_lisbon/). Transcripts done: S4E10-12.
+
+## Sun 13 Dec 05:30 (PC)
+- MV28 Lisbon "Are we sleeping together?" (S4E10, credits hidden) scheduled Mon 14 20:00: TT 6b1e1c08d87c4e02002ef417, YT 6b1e1c0bffbe2fdb2d87b0b5.
+- Transcription of S4/S5 resumed at S4E13.
