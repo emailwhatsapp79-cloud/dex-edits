@@ -319,3 +319,4 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
 - F1 Mon 14 18:00 = Bearman Mexico 2025 aura edit (engine/edit_ef_bearman_mexico.py, Murder In My Mind, 19.5 s): TT 6b1e31f73746f97ecc5dc4d8, YT 6b1e31fbb85c1cdb5207aa35 (1440p).
 - Transcription S4E10-16 done, running S4E17+. Next: movie Tue 15 20:00 (S4E10 mask trap), F1 Tue 15 18:00.
 - Sun 13 Dec ~07:35: Movies Tue 15 20:00 = MV29 Mentalist S4E10 mask trap (TT 68 s 6b1e36183746f97ecc5dcbad / YT 57.9 s 6b1e3baa71f3a70f045d3f5f). Remote Control checked: on. Still EMPTY: F1 Tue 15 18:00.
+- Sun 13 Dec ~08:20: Mentalist S3E18-23 transcripts made from the .srt files (engine/srt2tr.py: auto-fixes the srt drift against the audio, cue-level times ~0.3 s). Whisper still does S4/S5 (no .srt). For captions, whisper only the chosen clip window.
