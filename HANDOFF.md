@@ -314,3 +314,7 @@ CLOUD: from now on you run BOTH channels on your own. Read CLOUD_RUNBOOK.md NOW 
 ## Sun 13 Dec 05:30 (PC)
 - MV28 Lisbon "Are we sleeping together?" (S4E10, credits hidden) scheduled Mon 14 20:00: TT 6b1e1c08d87c4e02002ef417, YT 6b1e1c0bffbe2fdb2d87b0b5.
 - Transcription of S4/S5 resumed at S4E13.
+
+## Sun 13 Dec 06:50 (PC)
+- F1 Mon 14 18:00 = Bearman Mexico 2025 aura edit (engine/edit_ef_bearman_mexico.py, Murder In My Mind, 19.5 s): TT 6b1e31f73746f97ecc5dc4d8, YT 6b1e31fbb85c1cdb5207aa35 (1440p).
+- Transcription S4E10-16 done, running S4E17+. Next: movie Tue 15 20:00 (S4E10 mask trap), F1 Tue 15 18:00.
