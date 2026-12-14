@@ -11,7 +11,7 @@ import movie4 as m4
 # GPU encode (Dec 13): Intel HD 520 Quick Sync via VAAPI is ~7x faster than libx264 on this laptop; falls back to the CPU elsewhere
 _GPU = os.path.exists('/dev/dri/renderD128') and os.environ.get('NO_GPU') != '1'
 def venc(q=17):
-    return (['-vaapi_device', '/dev/dri/renderD128', '-vf', 'format=nv12,hwupload', '-c:v', 'h264_vaapi', '-qp', str(q - 1)] if _GPU
+    return (['-vaapi_device', '/dev/dri/renderD128', '-vf', 'format=nv12,hwupload', '-c:v', 'h264_vaapi', '-qp', str(q + 1)] if _GPU
             else ['-c:v', 'libx264', '-crf', str(q), '-preset', 'medium', '-pix_fmt', 'yuv420p'])
 
 N, FPS, SR = m4.N, m4.FPS, m4.SR
