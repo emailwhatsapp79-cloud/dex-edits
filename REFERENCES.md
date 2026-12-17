@@ -644,3 +644,7 @@ Links: tiktok.com/@hamiltonedit44/video/7719934334798499094 (Piastri 117k), 7719
 - Our version: engine/walk.py (Dec 17). Plan: every F1 driver + MotoGP rider we have posted, 2 a day.
 - @atousme: "Aura:" label on screen, colour -> black and white when the character turns serious. @myturn9311: 26 s of cinematic night
   motorsport shots (pit stops, rally, MX, F1), 9:16, no text - a mood montage.
+- @sunflowerkissedbyedits 7717418484434504999 (Dec 9, 18 s, 170k views / 37.8k likes) "the AURA they have", sound IMITADORA FUNK (Slowed).
+  A MEME CONTRAST edit: 16:9 race footage small in the middle of a black 9:16 frame, dark washed-out grade, one tiny lowercase caption
+  per half: "the Ferraris fighting each other" (0-6.7 s: both Ferraris side by side, near-contact, garage chaos) then "meanwhile the
+  McLarens" (6.7-18 s: the two McLarens racing wheel to wheel, cool and clean). Two teams, one joke, cut on the slowed funk beat.
