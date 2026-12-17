@@ -16,9 +16,12 @@ BEAT, WALK_AT, END = 0.5355, 4.0, 14.0
 CASC = None   # headless cv2 build has no Haar cascades: pass x for every clip
 
 
+LOOK = 'eq=contrast=1.10:saturation=1.28:gamma=1.04,vibrance=intensity=0.25,cas=0.75'   # Dec 17: the '4K look' (look.py bright + CAS)
+
+
 def venc(q=16):
-    return (['-vaapi_device', '/dev/dri/renderD128', '-vf', 'format=nv12,hwupload', '-c:v', 'h264_vaapi', '-qp', str(q + 1)] if _GPU
-            else ['-c:v', 'libx264', '-crf', str(q), '-preset', 'medium', '-pix_fmt', 'yuv420p'])
+    return (['-vaapi_device', '/dev/dri/renderD128', '-vf', LOOK + ',format=nv12,hwupload', '-c:v', 'h264_vaapi', '-qp', str(q + 1)] if _GPU
+            else ['-vf', LOOK, '-c:v', 'libx264', '-crf', str(q), '-preset', 'medium', '-pix_fmt', 'yuv420p'])
 
 
 def frames(src, t, n, speed=1.0):
@@ -60,10 +63,25 @@ def square(f, x, zoom=1.0, y=0.5):
     return cv2.warpAffine(f, M, (N, N), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT)
 
 
-def grade(f, amt=0.35):
-    x = f.astype(np.float32); x = (x - 128) * 1.08 + 124                                 # a touch more contrast, slightly darker
-    b = cv2.GaussianBlur(x, (0, 0), 1.4); x = x + amt * (x - b)                             # light sharpen (Dec 15: no soft edits)
+def grade(f, amt=0.25):
+    x = f.astype(np.float32); x = (x - 128) * 1.06 + 126
+    b = cv2.GaussianBlur(x, (0, 0), 1.2); x = x + amt * (x - b)                             # light sharpen before the encoder's CAS
+    hi = np.clip(x - 170, 0, 255); x = x + 0.35 * cv2.GaussianBlur(hi, (0, 0), 18)          # glow (bloom) on the highlights
     return np.clip(x * VIG, 0, 255).astype(np.uint8)
+
+
+def rgb_split(f, k):
+    """chromatic aberration: red right, blue left by k*14 px."""
+    d = int(round(k * 14))
+    if d < 1: return f
+    o = f.copy(); o[:, d:, 0] = f[:, :-d, 0]; o[:, :-d, 2] = f[:, d:, 2]; return o
+
+
+def leak(f, u, warm=True):
+    """light leak sweeping left to right (u 0..1)."""
+    cx = -0.3 + 1.6 * u; g = np.exp(-(((xx / N) - cx) ** 2) / 0.04)[..., None].astype(np.float32) * np.sin(np.pi * u)
+    col = np.array((255, 150, 60) if warm else (120, 90, 255), np.float32)
+    return np.clip(f.astype(np.float32) + g * col * 0.55, 0, 255).astype(np.uint8)
 
 
 yy, xx = np.mgrid[0:N, 0:N]; VIG = (1 - 0.35 * (((xx - N / 2) / (N / 2)) ** 2 + ((yy - N / 2) / (N / 2)) ** 2) / 2)[..., None].astype(np.float32)
@@ -87,6 +105,7 @@ def render(c, out):
     cuts.append(END)                                                                       # default: 4.0, 6.14, 8.28, 10.42, 12.56, 14.0
     clips = [c['intro']] + list(c['walk'])
     assert len(clips) == len(cuts) - 1, f'need 1 intro + {len(cuts) - 2} walk clips'
+    rng = np.random.default_rng(7)
     beats = [WALK_AT + BEAT * i for i in range(int((END - WALK_AT) / BEAT) + 1)]
     for i, (a, b) in enumerate(zip(cuts, cuts[1:])):
         src, t, x, *sp = clips[i]; n = round(b * FPS) - round(a * FPS); speed = sp[0] if sp else (1.0 if i == 0 else 0.5)
@@ -103,6 +122,11 @@ def render(c, out):
                 k_in = max(0, 1 - j / 5); k_out = max(0, 1 - (n - 1 - j) / 4) if i < len(clips) - 1 else 0
                 k = max(k_in, k_out)
                 if k > 0: f = whip(f, k); f = np.clip(f.astype(np.float32) * (1 + 0.5 * k), 0, 255).astype(np.uint8)   # whip + flash on the cut
+                if j < 6: sh = int((6 - j) * 3); f = np.roll(f, (rng.integers(-sh, sh + 1), rng.integers(-sh, sh + 1)), (0, 1))   # shake in
+                pulse = max(0, 1 - db / 0.12)
+                f = rgb_split(f, max(k_in, pulse * 0.8))                                           # colour split on cuts + beats
+                if pulse > 0: f = np.clip(f.astype(np.float32) * (1 + 0.14 * pulse), 0, 255).astype(np.uint8)   # beat flash
+                if i % 2 == 1 and j < 10: f = leak(f, j / 10, warm=(i % 4 == 1))                   # light leak on every other cut
                 if i % 2 == 0 and 0.45 < u < 0.58:                                                # one colour tint flash per other clip
                     T = TINTS[(i // 2) % 3]; f = np.clip(f.astype(np.float32) * 0.55 + T * 0.45, 0, 255).astype(np.uint8)
             elif n - j <= 4: f = whip(f, (5 - (n - j)) / 4)                                        # intro whips out into the walk
