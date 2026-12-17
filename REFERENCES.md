@@ -630,3 +630,17 @@ What they share (measured: frame sheets, scene cuts, audio):
 - Short: 11-23 s. The caption is 1 line ("wet in wec.", "Sunset + Racecar = Combo made in heaven").
 Why ours feel "without meaning": we stack commentary lines, captions, banners, counters and 1-beat cuts on TV footage
 cropped square - lots of information, no single feeling. These references pick ONE image idea and let it breathe.
+
+## WALK series (Desmond, Dec 17 2026) - @hamiltonedit44 "X's walk 😍" + 3 others
+Links: tiktok.com/@hamiltonedit44/video/7719934334798499094 (Piastri 117k), 7719625152056593686 (Russell 219k), 7719269057442172182 (Toto 130k),
+7717365477802118422 (Leclerc "prince of Monaco" 231k); @atousme 7719740453565828372 (Power Rangers aura, 650k); @myturn9311 7716349069832080692
+("art." motorsport montage, 375k); @jello_alexomu 7716217334947532063 (Shameless character edit, 2.4M).
+- One person per post, ~1 a day, square 1080, 13-15 s, caption just "<Name>'s walk 😍" + 4 tags. No text on screen, tiny centre watermark.
+- SAME sound on every post (original sound - 44Hamilton, 112 BPM, beat 0.535 s; saved privately as dex-edits-assets/songs/trend/walk_sound_44hamilton.wav).
+- 0-4 s: calm real clip of the person (gala, interview, selfie video). 4.0 s the beat comes in: the WALK - person walking toward camera
+  (real hallway footage for Leclerc; cut-out on stars/stage lights for Piastri/Russell), a new clip every ~2 s (4 beats) with a heavy
+  motion-blur whip + flash, colour tint flashes (blue/purple), slow push-in. Ends on the walk, song fades at 13.5 s, no end card.
+- Why it works: fans of each driver share their driver; short = rewatched 2-3x; looks like a runway/fashion edit.
+- Our version: engine/walk.py (Dec 17). Plan: every F1 driver + MotoGP rider we have posted, 2 a day.
+- @atousme: "Aura:" label on screen, colour -> black and white when the character turns serious. @myturn9311: 26 s of cinematic night
+  motorsport shots (pit stops, rally, MX, F1), 9:16, no text - a mood montage.
