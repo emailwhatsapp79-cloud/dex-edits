@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SONG = os.path.join(os.path.dirname(os.path.dirname(HERE)), 'dex-edits-assets', 'songs', 'trend', 'walk_sound_44hamilton.wav')
 ANTON = os.path.join(os.path.dirname(HERE), 'fonts', 'Anton.ttf')
 BEAT, WALK_AT, END = 0.5355, 4.0, 14.0
-CASC = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
+CASC = None   # headless cv2 build has no Haar cascades: pass x for every clip
 
 
 def venc(q=16):
@@ -47,6 +47,7 @@ def probe_w(src):
 
 
 def face_x(f):
+    if CASC is None: return None
     g = cv2.cvtColor(cv2.resize(f, (f.shape[1] // 3, 360)), cv2.COLOR_RGB2GRAY)
     fs = CASC.detectMultiScale(g, 1.1, 5, minSize=(18, 18))
     if len(fs) == 0: return None
@@ -80,7 +81,10 @@ def render(c, out):
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{N}x{N}', '-r', str(FPS), '-i', '-', *venc(16), body], stdin=subprocess.PIPE)
     im = Image.new('RGBA', (N, N), (0, 0, 0, 0)); ImageDraw.Draw(im).text((N - 140, 1010), 'DEX', font=ImageFont.truetype(ANTON, 30), fill=(255, 255, 255, 120))
     wm = np.asarray(im).astype(np.float32)[..., 3:4] / 255
-    cuts = [0.0, WALK_AT] + [WALK_AT + 4 * BEAT * i for i in range(1, 5)] + [END]         # 4.0, 6.14, 8.28, 10.42, 12.56, 14.0
+    bts = c.get('beats', [4, 4, 4, 4])                                                   # beats per walk clip (last clip runs to the end)
+    cuts = [0.0, WALK_AT]
+    for k in bts: cuts.append(cuts[-1] + k * BEAT)
+    cuts.append(END)                                                                       # default: 4.0, 6.14, 8.28, 10.42, 12.56, 14.0
     clips = [c['intro']] + list(c['walk'])
     assert len(clips) == len(cuts) - 1, f'need 1 intro + {len(cuts) - 2} walk clips'
     beats = [WALK_AT + BEAT * i for i in range(int((END - WALK_AT) / BEAT) + 1)]
@@ -93,8 +97,8 @@ def render(c, out):
             if i == 0: z = 1.0 + 0.05 * u                                                        # calm intro: slow push only
             else:
                 db = min(abs(tt - bt) for bt in beats if bt <= tt + 1e-6) if any(bt <= tt + 1e-6 for bt in beats) else 9
-                z = 1.04 + 0.05 * u + 0.05 * max(0, 1 - db / 0.18)                               # zoom pulse on every beat
-            f = grade(square(fr[j], xs, z, 0.45))
+                z = 1.0 + 0.04 * u + 0.05 * max(0, 1 - db / 0.18)                               # zoom pulse on every beat
+            f = grade(square(fr[j], xs, z, 0.45 if i == 0 else 0.0))   # walk clips: keep the head (top-anchored crop)
             if i > 0:
                 k_in = max(0, 1 - j / 5); k_out = max(0, 1 - (n - 1 - j) / 4) if i < len(clips) - 1 else 0
                 k = max(k_in, k_out)
