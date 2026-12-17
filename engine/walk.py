@@ -97,7 +97,7 @@ def whip(f, k):
 def render(c, out):
     os.makedirs(os.path.dirname(out), exist_ok=True); body = out[:-4] + '_body.mp4'
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{N}x{N}', '-r', str(FPS), '-i', '-', *venc(16), body], stdin=subprocess.PIPE)
-    im = Image.new('RGBA', (N, N), (0, 0, 0, 0)); ImageDraw.Draw(im).text((N - 140, 1010), 'DEX', font=ImageFont.truetype(ANTON, 30), fill=(255, 255, 255, 120))
+    im = Image.new('RGBA', (N, N), (0, 0, 0, 0)); ImageDraw.Draw(im).text((N - 140 - 20 * (len(c.get('mark', 'DEX')) - 3), 1010), c.get('mark', 'DEX'), font=ImageFont.truetype(ANTON, 30), fill=(255, 255, 255, 120))
     wm = np.asarray(im).astype(np.float32)[..., 3:4] / 255
     bts = c.get('beats', [4, 4, 4, 4])                                                   # beats per walk clip (last clip runs to the end)
     cuts = [0.0, WALK_AT]
