@@ -16,7 +16,7 @@ BEAT, WALK_AT, END = 0.5355, 4.0, 14.0
 CASC = None   # headless cv2 build has no Haar cascades: pass x for every clip
 
 
-LOOK = 'eq=contrast=1.10:saturation=1.28:gamma=1.04,vibrance=intensity=0.25,cas=0.75'   # Dec 17: the '4K look' (look.py bright + CAS)
+LOOK = 'cas=0.45'   # Dec 18: Desmond - NO fake 4K look (glow/blur). Clean source, light sharpen only
 
 
 def venc(q=16):
@@ -64,10 +64,7 @@ def square(f, x, zoom=1.0, y=0.5):
 
 
 def grade(f, amt=0.25):
-    x = f.astype(np.float32); x = (x - 128) * 1.06 + 126
-    b = cv2.GaussianBlur(x, (0, 0), 1.2); x = x + amt * (x - b)                             # light sharpen before the encoder's CAS
-    hi = np.clip(x - 170, 0, 255); x = x + 0.35 * cv2.GaussianBlur(hi, (0, 0), 18)          # glow (bloom) on the highlights
-    return np.clip(x * VIG, 0, 255).astype(np.uint8)
+    return f                                                                                # Dec 18: no glow / vignette / grade
 
 
 def rgb_split(f, k):
@@ -124,7 +121,7 @@ def render(c, out):
                 if k > 0: f = whip(f, k); f = np.clip(f.astype(np.float32) * (1 + 0.5 * k), 0, 255).astype(np.uint8)   # whip + flash on the cut
                 if j < 6: sh = int((6 - j) * 3); f = np.roll(f, (rng.integers(-sh, sh + 1), rng.integers(-sh, sh + 1)), (0, 1))   # shake in
                 pulse = max(0, 1 - db / 0.12)
-                f = rgb_split(f, max(k_in, pulse * 0.8))                                           # colour split on cuts + beats
+                f = rgb_split(f, k_in * 0.5)                                                         # small split only on cut frames
                 if pulse > 0: f = np.clip(f.astype(np.float32) * (1 + 0.14 * pulse), 0, 255).astype(np.uint8)   # beat flash
                 if i % 2 == 1 and j < 10: f = leak(f, j / 10, warm=(i % 4 == 1))                   # light leak on every other cut
                 if i % 2 == 0 and 0.45 < u < 0.58:                                                # one colour tint flash per other clip
