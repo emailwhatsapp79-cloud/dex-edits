@@ -648,3 +648,20 @@ Links: tiktok.com/@hamiltonedit44/video/7719934334798499094 (Piastri 117k), 7719
   A MEME CONTRAST edit: 16:9 race footage small in the middle of a black 9:16 frame, dark washed-out grade, one tiny lowercase caption
   per half: "the Ferraris fighting each other" (0-6.7 s: both Ferraris side by side, near-contact, garage chaos) then "meanwhile the
   McLarens" (6.7-18 s: the two McLarens racing wheel to wheel, cool and clean). Two teams, one joke, cut on the slowed funk beat.
+
+## Dec 18 batch (Desmond: copy each one exactly - effects, structure, sound; F1/MotoGP + Mentalist versions)
+Sounds saved privately in dex-edits-assets/songs/trend/ (names below). Videos in work/refs7/rN.mp4.
+- r1 brolyxverse "Ket Slater | REMA EDIT" (567k, 16.5 s, 4:5): 0-5.5 s ONE calm close shot (smirk/talking face) = hook, then a cut every ~1 s
+  with red/yellow light-leak flashes and a glitch white title ("BAD BOY") at 8.7 s, ends fading to dark ~13.5 s. Sound rema_ketslater_broly.wav (beat from 5.9 s).
+- r2 crannyjr "Lamine Bicyy" (9.8M!, 11.7 s, square): 0-3.8 s one continuous shot (turns, sits, back to camera "10"), then a cut on EVERY beat
+  (0.53 s, 112 BPM) alternating celebration close-ups with the bicycle-kick goal, shown twice. Cool desaturated teal grade. lamine_bicycle_cranny.wav.
+- r3 moaaz "Best Aura Farmer Of All time" (412k, 44.5 s, square): top banner question "WHO'S THE BEST AURA FARMER OF ALL TIME?" over 1 s shots of
+  different characters (Bateman, Dexter, PATRICK JANE, Tony Stark) 0-10.3 s, black, then the winner (Shelby) SAYING his lines with glowing word-by-word
+  captions (blue/gold neon), flashes, RGB, fast montage, glitch logo outro. Desmond: F1 + MotoGP versions where the winner says an aura line or roasts someone. aura_farmer_moaaz.wav.
+- r4 nelo.edits "His aura" (483k, 25 s, square): label "THAT LOOK:" at centre for 0-10.5 s over one dialogue scene (his stare + the other man's reaction),
+  then the beat drops: cuts every ~0.8 s - smoking, walking, staring, repeated. his_aura_nelo.wav (152 BPM; first 10.5 s = scene dialogue).
+- r5 moaaz "Moon Baek's Coldest Entry" (2.3M, 39 s, square): top banner title, entry from the feet up, slow walk toward camera in neon night,
+  flashes/overexposed whites, then fast montage, glitch logo outro. coldest_entry_moaaz.wav.
+- r6 bayoedit "Cool x Dark" Rema (41k, 24.5 s): "COOL" label on bright clips 0-6.6 s, then "DARK" label - dark blue clips, sparks, white sketch-effect stills. rema_cool_dark_bayo.wav.
+- r7 / r8 CapCut "Pioneer template" (207k / 74k, 22 s, 3:4): fade in from black (person dancing), B&W flash at 5.3 s, then quick cuts with zoom blur,
+  red light leaks, white flash end 20.7 s. Happy/smiling person montage. template_young_ceo.wav / template_gold_kawaii.wav (same template).
